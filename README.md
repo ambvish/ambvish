@@ -31,7 +31,7 @@
 
 I'm Vishnu. I work on vision-language models, LLM agents and robotics,<br/>
 from early research all the way to software people actually use.<br/>
-Studying Computer Science at **BITS Pilani** and **Iowa State**, with a focus on AI and robotics.
+Studying Computer Science at **BITS Pilani** & **Iowa State**, with a focus on AI and robotics.
 
 <a href="#aiira"><img src="assets/aiira.svg" width="110" alt="AIIRA" /></a>
 <a href="#hivemind"><img src="assets/hivemind.svg" width="110" alt="Hivemind" /></a>
